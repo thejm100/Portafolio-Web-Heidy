@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b24"/>
+      <stop offset="100%" stop-color="#352547"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e85d4a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg1)" rx="16"/>
+  <!-- Grid sutil -->
+  <line x1="80" y1="0" x2="80" y2="520" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="720" y1="0" x2="720" y2="520" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="0" y1="80" x2="800" y2="80" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="0" y1="440" x2="800" y2="440" stroke="#ffffff" stroke-opacity="0.05"/>
+  <!-- Tarjeta principal de identidad -->
+  <rect x="80" y="75" width="380" height="250" rx="14" fill="#faf7f5"/>
+  <circle cx="165" cy="175" r="46" fill="url(#accent1)"/>
+  <path d="M148 175 L165 150 L182 175 L165 200 Z" fill="#faf7f5"/>
+  <text x="235" y="168" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#1e1b24">AURA CAFÉ</text>
+  <text x="235" y="196" font-family="Arial, sans-serif" font-size="13" letter-spacing="3" fill="#e85d4a">IDENTIDAD VISUAL</text>
+  <rect x="235" y="215" width="170" height="3" fill="#1e1b24" rx="2"/>
+  <text x="120" y="275" font-family="Arial, sans-serif" font-size="12" fill="#5b5466">Logotipo · Paleta cromática · Papelería</text>
+  <!-- Paleta de colores -->
+  <rect x="495" y="75" width="225" height="250" rx="14" fill="#2a2433" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="520" y="112" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#faf7f5" letter-spacing="1.5">PALETA DE MARCA</text>
+  <rect x="520" y="132" width="175" height="36" rx="8" fill="#e85d4a"/>
+  <text x="532" y="155" font-family="monospace" font-size="12" fill="#ffffff">#E85D4A · Coral Vivo</text>
+  <rect x="520" y="180" width="175" height="36" rx="8" fill="#f59e0b"/>
+  <text x="532" y="203" font-family="monospace" font-size="12" fill="#1e1b24">#F59E0B · Ámbar</text>
+  <rect x="520" y="228" width="175" height="36" rx="8" fill="#faf7f5"/>
+  <text x="532" y="251" font-family="monospace" font-size="12" fill="#1e1b24">#FAF7F5 · Crema</text>
+  <rect x="520" y="276" width="175" height="32" rx="8" fill="#1e1b24" stroke="#ffffff" stroke-opacity="0.2"/>
+  <text x="532" y="297" font-family="monospace" font-size="12" fill="#faf7f5">#1E1B24 · Tinta</text>
+  <!-- Barra inferior -->
+  <rect x="80" y="355" width="640" height="90" rx="14" fill="#2a2433"/>
+  <text x="110" y="393" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#faf7f5">Branding para Microempresa Local</text>
+  <text x="110" y="418" font-family="Arial, sans-serif" font-size="13" fill="#c7bfd4">Diseñado en Adobe Illustrator · Manual de marca y aplicaciones</text>
+  <rect x="590" y="382" width="105" height="34" rx="17" fill="#e85d4a"/>
+  <text x="642" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">Ai · Vector</text>
+</svg>

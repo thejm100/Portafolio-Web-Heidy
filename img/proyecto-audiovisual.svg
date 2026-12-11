@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b24"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e85d4a"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg4)" rx="16"/>
+  <!-- Marco cinematográfico -->
+  <rect x="75" y="65" width="650" height="295" rx="14" fill="#18181b" stroke="#ffffff" stroke-opacity="0.15" stroke-width="2"/>
+  <rect x="95" y="85" width="610" height="225" rx="8" fill="url(#beam)" fill-opacity="0.25"/>
+  <!-- Círculo Play central -->
+  <circle cx="400" cy="197" r="46" fill="#e85d4a"/>
+  <polygon points="388,177 388,217 422,197" fill="#ffffff"/>
+  <!-- Detalles de storyboard / timeline -->
+  <rect x="95" y="325" width="120" height="16" rx="8" fill="#f59e0b"/>
+  <rect x="228" y="325" width="190" height="16" rx="8" fill="#6d28d9"/>
+  <rect x="431" y="325" width="150" height="16" rx="8" fill="#e85d4a"/>
+  <rect x="594" y="325" width="111" height="16" rx="8" fill="#334155"/>
+  <!-- Texto inferior -->
+  <rect x="75" y="385" width="650" height="80" rx="14" fill="#27272a"/>
+  <text x="105" y="420" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#faf7f5">Dirección Visual &amp; Piezas Audiovisuales</text>
+  <text x="105" y="445" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Formación técnica en Audiovisuales y Cine · Afiche, concepto y composición</text>
+  <rect x="595" y="408" width="105" height="34" rx="17" fill="#f59e0b"/>
+  <text x="647" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1e1b24">Cine · Visual</text>
+</svg>
