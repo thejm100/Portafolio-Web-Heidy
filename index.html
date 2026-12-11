@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heidy Hurtado | Portafolio de Diseño Gráfico</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Encabezado y menú de navegación -->
+    <header>
+      <div class="header-top">
+        <h1>Heidy Hurtado · Diseño Gráfico</h1>
+        <!-- Botón visible solo en pantallas pequeñas -->
+        <button
+          type="button"
+          class="btn-hamburguesa"
+          id="btn-hamburguesa"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#sobre_mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Presentación principal -->
+      <section class="hero">
+        <div class="hero-contenido">
+          <span class="hero-etiqueta"
+            >Diseñadora Gráfica &amp; Técnica en Audiovisuales y Cine</span
+          >
+          <h2>Hola, soy Heidy Hurtado</h2>
+          <p>
+            Transformo ideas en piezas visuales claras y memorables para
+            negocios y microempresas. Especializada en Adobe Illustrator,
+            Photoshop y producción gráfica para medios digitales e impresos.
+          </p>
+          <div class="hero-botones">
+            <a href="#proyectos" class="btn-hero-primario">Ver Proyectos</a>
+            <a href="#contacto" class="btn-hero-secundario">Contactar</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre mí -->
+      <section id="sobre_mi">
+        <h2>Sobre mí</h2>
+        <p class="p-justify">
+          Soy diseñadora gráfica en formación profesional en la
+          <strong>I.U. Pascual Bravo</strong> y técnica en
+          <strong>Audiovisuales y Cine (ITM)</strong>, ubicada en Medellín,
+          Antioquia. Cuento con experiencia práctica colaborando de manera
+          independiente con pequeños negocios y microempresas en el desarrollo
+          de piezas con <strong>Adobe Illustrator y Adobe Photoshop</strong>,
+          abarcando formatos de impresión, redes sociales y presentaciones.
+        </p>
+        <p class="p-justify">
+          Me caracterizo por ser una persona proactiva, creativa, responsable,
+          comprometida y honesta, con una fuerte orientación al cliente, el
+          logro de objetivos y la calidad visual en cada proyecto.
+        </p>
+      </section>
+
+      <!-- Habilidades técnicas y blandas -->
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <article class="tarjeta-habilidades">
+          <h3>Herramientas y Producción</h3>
+          <ul class="lista-habilidades">
+            <!-- El porcentaje de cada barra se controla con la variable --porcentaje -->
+            <li class="habilidad" style="--porcentaje: 85%">
+              <div class="habilidad-info">
+                <span>1. Adobe Illustrator</span>
+                <span class="porcentaje">85%</span>
+              </div>
+              <div class="barra-fondo">
+                <div class="barra-relleno"></div>
+              </div>
+            </li>
+
+            <li class="habilidad" style="--porcentaje: 80%">
+              <div class="habilidad-info">
+                <span>2. Adobe Photoshop</span>
+                <span class="porcentaje">80%</span>
+              </div>
+              <div class="barra-fondo">
+                <div class="barra-relleno"></div>
+              </div>
+            </li>
+
+            <li class="habilidad" style="--porcentaje: 85%">
+              <div class="habilidad-info">
+                <span>3. Diseño para Redes Sociales</span>
+                <span class="porcentaje">85%</span>
+              </div>
+              <div class="barra-fondo">
+                <div class="barra-relleno"></div>
+              </div>
+            </li>
+
+            <li class="habilidad" style="--porcentaje: 75%">
+              <div class="habilidad-info">
+                <span>4. Producción e Impresión</span>
+                <span class="porcentaje">75%</span>
+              </div>
+              <div class="barra-fondo">
+                <div class="barra-relleno"></div>
+              </div>
+            </li>
+
+            <li class="habilidad" style="--porcentaje: 75%">
+              <div class="habilidad-info">
+                <span>5. Audiovisuales y Cine</span>
+                <span class="porcentaje">75%</span>
+              </div>
+              <div class="barra-fondo">
+                <div class="barra-relleno"></div>
+              </div>
+            </li>
+
+            <li class="habilidad" style="--porcentaje: 85%">
+              <div class="habilidad-info">
+                <span>6. Herramientas Office</span>
+                <span class="porcentaje">85%</span>
+              </div>
+              <div class="barra-fondo">
+                <div class="barra-relleno"></div>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="tarjeta-blandas">
+          <h3>Habilidades Blandas y Creativas</h3>
+          <ol>
+            <li>Transmisión de conceptos mediante recursos gráficos</li>
+            <li>Creatividad e ideación visual</li>
+            <li>Pensamiento orientado al cliente</li>
+            <li>Gestión de proyectos</li>
+            <li>Razonamiento crítico</li>
+            <li>Rápido aprendizaje</li>
+            <li>Buena comunicación</li>
+            <li>Responsabilidad y compromiso</li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- Proyectos destacados -->
+      <section id="proyectos">
+        <h2>Proyectos</h2>
+
+        <!-- Filtros por categoría -->
+        <div class="filtros-proyectos">
+          <button
+            type="button"
+            class="btn-filtro activo"
+            data-categoria="todos"
+          >
+            Todos
+          </button>
+          <button type="button" class="btn-filtro" data-categoria="branding">
+            Branding
+          </button>
+          <button type="button" class="btn-filtro" data-categoria="redes">
+            Redes Sociales
+          </button>
+          <button type="button" class="btn-filtro" data-categoria="impresion">
+            Impresión
+          </button>
+          <button type="button" class="btn-filtro" data-categoria="audiovisual">
+            Audiovisual
+          </button>
+        </div>
+
+        <!-- Reemplaza las imágenes en img/ por las exportaciones reales de tus diseños -->
+        <article class="tarjeta-proyecto" data-categoria="branding">
+          <span class="etiqueta-categoria">Branding · Illustrator</span>
+          <h3>Identidad Visual para Microempresas</h3>
+          <p class="p-justify">
+            Desarrollo de logotipos vectoriales, paletas cromáticas y
+            aplicaciones básicas de marca pensadas para pequeños negocios que
+            buscan proyectar confianza y diferenciarse en su sector.
+          </p>
+          <img
+            src="img/proyecto-branding.svg"
+            alt="Muestra de identidad visual y paleta de marca"
+            width="400"
+            height="260"
+          />
+        </article>
+
+        <article class="tarjeta-proyecto" data-categoria="redes">
+          <span class="etiqueta-categoria"
+            >Redes Sociales · Photoshop &amp; Ai</span
+          >
+          <h3>Campañas y Contenido para Redes Sociales</h3>
+          <p class="p-justify">
+            Diseño de publicaciones promocionales, carruseles informativos e
+            historias optimizadas para Instagram y Facebook, manteniendo
+            coherencia estética y claridad en el mensaje comercial.
+          </p>
+          <img
+            src="img/proyecto-redes.svg"
+            alt="Muestra de piezas gráficas para redes sociales"
+            width="400"
+            height="260"
+          />
+        </article>
+
+        <article class="tarjeta-proyecto" data-categoria="impresion">
+          <span class="etiqueta-categoria">Impresión · Producción Gráfica</span>
+          <h3>Material Impreso, Catálogos y Papelería</h3>
+          <p class="p-justify">
+            Diagramación de volantes, tarjetas de presentación, catálogos y
+            piezas promocionales preparadas con especificaciones técnicas de
+            color e impresión para resultados nítidos en físico.
+          </p>
+          <img
+            src="img/proyecto-impreso.svg"
+            alt="Muestra de catálogo y papelería impresa"
+            width="400"
+            height="260"
+          />
+        </article>
+
+        <article class="tarjeta-proyecto" data-categoria="audiovisual">
+          <span class="etiqueta-categoria">Audiovisual · Composición</span>
+          <h3>Piezas Visuales y Apoyo Audiovisual</h3>
+          <p class="p-justify">
+            Creación de afiches, portadas y recursos gráficos integrando
+            criterios de encuadre, narrativa visual y ritmo adquiridos en la
+            formación técnica en Audiovisuales y Cine.
+          </p>
+          <img
+            src="img/proyecto-audiovisual.svg"
+            alt="Muestra de composición y dirección visual audiovisual"
+            width="400"
+            height="260"
+          />
+        </article>
+      </section>
+    </main>
+
+    <!-- Trayectoria: Educación, Experiencia y Referencias -->
+    <aside id="trayectoria">
+      <h2>Trayectoria y Referencias</h2>
+
+      <article>
+        <h3>Experiencia Laboral</h3>
+        <p class="p-justify">
+          <strong>Auxiliar en Diseño Gráfico (Freelancer) · 6 meses</strong>
+          <br />
+          Creación de piezas gráficas para microempresas y negocios pequeños con
+          Adobe Illustrator y Photoshop, produciendo contenido para impresión,
+          redes sociales y presentaciones.
+        </p>
+        <p class="p-justify">
+          <strong>Secretaria · Cerrajería y Diseños Jireth · 1 año</strong>
+          <br />
+          Atención directa al cliente, organización administrativa y apoyo
+          operativo en la gestión diaria del negocio.
+        </p>
+      </article>
+
+      <article>
+        <h3>Educación</h3>
+        <p class="p-justify">
+          <strong>Profesional en Diseño Gráfico</strong> <br />
+          I.U. Pascual Bravo · 2025 – Actualidad
+        </p>
+        <p class="p-justify">
+          <strong>Técnica en Audiovisuales y Cine</strong> <br />
+          I.E. Eduardo Santos, Sede: Pedro J – ITM · 2023 – 2024
+        </p>
+      </article>
+
+      <article>
+        <h3>Referencias</h3>
+        <p class="p-justify">
+          <strong>Isabel Florez</strong> · Diseñadora Gráfica Freelancer
+          <br />
+          Tel: 319 675 2613 · icfpublicidadcreativa@gmail.com
+        </p>
+        <p class="p-justify">
+          <strong>Mirla Mosquera</strong> · Diseñadora Gráfica Freelancer
+          <br />
+          Tel: 300 837 0753 · mirlaandreamosquera@gmail.com
+        </p>
+        <p class="p-justify">
+          <strong>Felipe Calle</strong> · Analista de Servicios Comfama
+          <br />
+          Tel: 301 232 7107 · luiscallearias@gmail.com
+        </p>
+      </article>
+    </aside>
+
+    <!-- Contacto y derechos de autor -->
+    <footer id="contacto">
+      <p class="p-justify">
+        <strong>Medellín, Antioquia</strong> <br />
+        Correo:
+        <a class="a" href="mailto:hhurtadobuenano@gmail.com"
+          >hhurtadobuenano@gmail.com</a
+        >
+      </p>
+      <p>
+        Portafolio de Heidy Hurtado <br />
+        &copy;2026 Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
